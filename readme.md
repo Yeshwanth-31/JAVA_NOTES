@@ -1,6 +1,7 @@
 ARRAYS:
 
 PATTERNS:
+
 1.pattern1
 
 ```
